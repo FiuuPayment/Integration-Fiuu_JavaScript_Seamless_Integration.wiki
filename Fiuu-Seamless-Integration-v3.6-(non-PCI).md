@@ -1,9 +1,18 @@
 Seamless Integration
 =======================================
-Latest update 2015/11/25
 
-- Implement payment timer.
-- Fix popup issue on iOS 9.*
+Latest update: 2016/04/25
+
+- Add new Payment Channel: POLi Payment
+
+Updated: 2016/04/14
+
+- Add new Payment Channel: Alipay
+
+Updated 2016/04/01
+
+- Add new Payment Channel: China Union Pay
+- Add VisaCheckout in Credit Card Payment form
 
 
 Important
@@ -15,14 +24,14 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support: support@fiuu.com**
 
 Include below javascript library in your web.
 
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.5/js/MOLPay_seamless.deco.js"></script> 
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.6/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
@@ -34,15 +43,15 @@ Example 1
 ```
 Example 2
 ---------
-![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.5/images/seamless-demo-v3.5.png)
+![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.5/index.html) or [download](https://molpay.com/seamless-demo/v3.5/download/seamless-demo-v3.5.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.6/index.html) or [download](https://molpay.com/seamless-demo/v3.6/download/seamless-demo-v3.6.zip).
 
 Example 3 (Payment Timer Enable)
 --------------------------------
-![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.5/images/seamless-demo-v3.5-withtimer.png)
+![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.5/index2.html) or [download](https://molpay.com/seamless-demo/v3.5/download/seamless-demo-v3.5.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.6/index2.html) or [download](https://molpay.com/seamless-demo/v3.6/download/seamless-demo-v3.6.zip).
 
 Usage
 -----
@@ -127,21 +136,34 @@ No | Code | Description| Type
 |2. | amb  | Am Bank (Am Online) | Online Banking
 |3. | bankislam | Bank Islam | Online Banking
 |4. | cimbclicks | CIMB Bank(CIMB Clicks) | Online Banking
-|5. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
-|6. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
-|7. | maybank2u | Maybank(Maybank2u) | Online Banking
-|8. | pbb  | PublicBank (PBB Online) | Online Banking
-|9. | rhb  | RHB Bank(RHB Now) | Online Banking
-|10. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-|11. | credit | Credit Card/ Debit Card | Credit Card
-|12. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
-|13. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
-|14. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
-|15. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
-|16. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
-|17. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-|18. | paypal | PayPal | Credit Card
-|19. | enetsD | eNETS | Online Banking
+|5. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
+|6. | maybank2u | Maybank(Maybank2u) | Online Banking
+|7. | pbb  | PublicBank (PBB Online) | Online Banking
+|8. | rhb  | RHB Bank(RHB Now) | Online Banking
+|9. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
+|10. | fpx_amb  | FPX Am Bank (Am Online) | Online Banking
+|11. | fpx_bimb | FPX Bank Islam | Online Banking
+|12. | fpx_cimbclicks | FPX CIMB Bank(CIMB Clicks) | Online Banking
+|13. | fpx_hlb  | FPX Hong Leong Bank(HLB Connect) | Online Banking
+|14. | fpx_mb2u | FPX Maybank(Maybank2u) | Online Banking
+|15. | fpx_pbb  | FPX PublicBank (PBB Online) | Online Banking
+|16. | fpx_rhb  | FPX RHB Bank(RHB Now) | Online Banking
+|17. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+|18. | credit | Credit Card/ Debit Card | Credit Card
+|19. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
+|20. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
+|21. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
+|22. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
+|23. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+|24. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
+|25. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+|26. | paypal | PayPal | Credit Card
+|27. | enetsD | eNETS | Online Banking
+|28. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
+|29. | alipay | Alipay.com  | Third-party Online Payment Platform
+|30. | polipayment| POLi Payment | Indirect Internet Banking
+|31. | cash-epay| e-pay| Physical Payment
+|32. | WEBCASH | WEBCASH | WEBCASH
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
@@ -155,10 +177,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

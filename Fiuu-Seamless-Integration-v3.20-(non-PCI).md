@@ -1,9 +1,12 @@
 Seamless Integration
 =======================================
 
-Latest update: 2020/04/02
+Latest update: 2019/01/30
 
-- Added fingerprint
+- Add new Payment Channel: 
+   - KBANK_PayPlus (Fee on user)
+
+
 
 Important
 --------------------
@@ -14,14 +17,14 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support : support-sa@razer.com**
+**Register your domain by email to our support : support@fiuu.com**
 
 Include below javascript library in your web.
 
 ```html
  <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.23/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.20/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
@@ -35,14 +38,14 @@ Example 2
 ---------
 ![image](https://user-images.githubusercontent.com/19460508/77296052-ef0a4f00-6d21-11ea-9af4-6072338bdee6.png)
 
-View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
+View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![image](https://user-images.githubusercontent.com/19460508/77296058-f3366c80-6d21-11ea-897c-e52c619d3633.png)
 
-View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
+View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
 Usage
 -----
@@ -273,40 +276,6 @@ Appendix C: Channel details (mpschannel)
 | 142. |  BBL_IB  				|	Bangkok Bank 							|	Online Banking												|	THB
 | 143. |  BBL_IB_U  				|	Bangkok Bank 							|	Online Banking (Fee on user)											|	THB
 | 144. |  KBANK_PayPlus				|	Kasikornbank 							|	Online Banking (Fee on user)											|	THB
-| 145. |  RazerPay				|	Razer Pay 							|		e-Wallet											|	MYR
-| 146. |  MB2U_QRPay-Push		        |	Maybank QRPay 							|		e-Wallet											|	MYR
-| 147. |  Alipay-preAuth				|	Alipay Pre-auth 							|		e-Wallet											|	MYR
-| 148. |  GrabPay				|	GrabPay 							|		e-Wallet											|	MYR
-| 149. |  TNG-EWALLET				|	Touch 'N Go 							|		e-Wallet											|	MYR
-| 150. |  ESUN_Cash711				|	ESUN Cash-711 							|		Physical Payment											|	TWD
-| 151. |  ESUN_CashFamilyMart				|	ESUN Cash FamilyMart 							|		Physical Payment											|	TWD
-| 152. |  ESUN_ATM				|	ESUN ATM 							|		Virtual Account											|	TWD
-| 153. |  ESUN_CashHiLife				|	ESUN Cash Hi-Life 							|		Physical Payment											|	TWD
-| 154.  |  credit7 					|	Credit Card/ Debit Card 																|	Multi Currency Credit Card 								|	Multi Currency   
-| 155.  |  FPX_B2B_ABBM | FPX B2B AffinMax | Online Banking | MYR     
-| 156.  |  FPX_B2B_CITIBANK   | FPX B2B CITIBANK | Online Banking | MYR  
-| 157.  |  FPX_B2B_BKRM   | FPX B2B i-bizRAKYAT | Online Banking | MYR  
-| 158.  |  FPX_B2B_PBBE   | FPX B2B Public Bank Enterprise | Online Banking | MYR  
-| 159.  |  FPX_B2B_UOBR   | FPX B2B UOB Regional | Online Banking | MYR  
-
-
-
-Appendix D: mpsbill_desc for Taiwan Channels   
---------------------------------   
-
-For ​**one**​ item can use below format:   
-`<Product Category>`**​||**`​<Product Name>​`**||**`​<Total Amount>`   
-
-Example:   
-Clothes||baby's clothes||TWD200  
-  
-For ​**more than one**​ items may use format below:   
-`<Product Category>` **​||** `​<Product Name>`​ **;** `​<Product Name>​` **||** `​<Total Amount>`   
-
-Example:   
-Appliances||HITACHI Refrigerator;SAMSUNG TV||TWD16000   
-Appliances||HITACHI Refrigerator;SAMSUNG TV;Sharp Blender||TWD18000   
-
 
 Data attributes for individual Razer Merchant Services seamless
 ----------------------------------------------
@@ -320,10 +289,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razeer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@molpay.com <br>
+Marketing Campaign : marketing@molpay.com <br>
+Channel/Partner Enquiry : channel@molpay.com <br>
+Media Contact : media@molpay.com <br>
+R&D and Tech-related Suggestion : technical@molpay.com <br>
+Abuse Reporting : abuse@molpay.com

@@ -1,12 +1,10 @@
 Seamless Integration
 =======================================
-Latest update 2015/07/29
+Latest update 2015/11/25
 
-- New supporting channel (``NGANLUONG``).
+- Implement payment timer.
+- Fix popup issue on iOS 9.*
 
-Update on 2015/07/09
-
-- New supporting channel (``Multi Currency Credit Card, ATMVA, dragonpay, paysbuy, Point-BCard``).
 
 Important
 --------------------
@@ -17,14 +15,14 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support: support@fiuu.com**
 
 Include below javascript library in your web.
 
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.2/js/MOLPay_seamless.deco.js"></script> 
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.5/js/MOLPay_seamless.deco.js"></script> 
 ```
 
 Example 1
@@ -38,7 +36,13 @@ Example 2
 ---------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.5/images/seamless-demo-v3.5.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.3/index.html) or [download](https://molpay.com/seamless-demo/v3.3/download/seamless-demo-v3.3.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.5/index.html) or [download](https://molpay.com/seamless-demo/v3.5/download/seamless-demo-v3.5.zip).
+
+Example 3 (Payment Timer Enable)
+--------------------------------
+![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.5/images/seamless-demo-v3.5-withtimer.png)
+
+View our [demo](https://molpay.com/seamless-demo/v3.5/index2.html) or [download](https://molpay.com/seamless-demo/v3.5/download/seamless-demo-v3.5.zip).
 
 Usage
 -----
@@ -92,6 +96,9 @@ mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string prov
 mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
 mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default
 mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.
+mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable this feature
+mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory when timer is enable. E.g. #timercounter, .timercounter
+mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page.
 
 Appendix A: Data Type Details
 --------------------------------
@@ -132,6 +139,9 @@ No | Code | Description| Type
 |14. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
 |15. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
 |16. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
+|17. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+|18. | paypal | PayPal | Credit Card
+|19. | enetsD | eNETS | Online Banking
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
@@ -145,10 +155,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

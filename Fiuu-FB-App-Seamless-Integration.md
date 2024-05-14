@@ -1,22 +1,5 @@
-Seamless Integration
+Razer Merchant Services FB App Seamless Integration
 =======================================
-Latest update 2015/10/29
-
-- New supporting channel (``paypal``).
-
-Update 2015/08/21
-
-- Fix popup blocker issue for channel CIMB-Clicks.
-- Changing overlay plugin from loadmask to blockUI.
-- New supporting channel (``crossborder``).
-
-Update 2015/07/29
-
-- New supporting channel (``NGANLUONG``).
-
-Update on 2015/07/09
-
-- New supporting channel (``Multi Currency Credit Card, ATMVA, dragonpay, paysbuy, Point-BCard``).
 
 Important
 --------------------
@@ -24,31 +7,34 @@ Important
 Please do not generate your vcode in JS as this will disclose the merchant verify key.
 ``
 
+Please refer our example file [FB-App-Seamless](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/tree/master/FB%20App%20Seamless%20%28example%29)
+
+1. Change your App-ID in line 7: `appId: '{Your FB AppID}'`
+
+2. Change your Merchant ID in line 22: `data-mpsmerchantid=\"{MerchantID}\"`
+
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support: suppor@fiuu.com**
 
 Include below javascript library in your web.
 
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.3/js/MOLPay_seamless.deco.js"></script> 
+ Put your .js file here. For example:"<script src="./molpay_facebook_seamless.js"></script>"
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/js/MOLPay_seamless.deco.js"></script> 
 ```
 
-Example 1
+Example
 ---------
-![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
+
+<a href="https://apps.facebook.com/molpayapp/" target="_blank">Click to see FB payment</a>
 ```html
 <!-- Button trigger MOLPay Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
 ```
-Example 2
----------
-![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.5/images/seamless-demo-v3.5.png)
-
-View our [demo](https://molpay.com/seamless-demo/v3.3/index.html) or [download](https://molpay.com/seamless-demo/v3.3/download/seamless-demo-v3.3.zip).
 
 Usage
 -----
@@ -87,14 +73,14 @@ $( document ).ready(function() {
 
 Options can be passed via data attributes or JavaScript. For data attributes, append the option name to <code>data-</code>, as in <code>data-mpsamount=""</code>.
 
- Name   |   Data Type (size)   |   M/O   | Description |
-:------- | :------------------: | :-----: | :----------- |
+Name | Data Type (size) | M/O | Description
+--- | --- | --- | --- | ---
 mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
 mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
 mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
 mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant.
-mpsbill_name |	a{1..128} |	*M* |	Buyer name.
-mpsbill_email |	ans{1..128} |	*M* |	Buyer email.
+mpsbill_name |	a{1..128} |	*M* |	Propagated from FB.
+mpsbill_email |	ans{1..128} |	*M* |	Propagated from FB.
 mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number.
 mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by merchant / buyer.
 mpscountry |	a{2} |	*O* |	Buyer country.
@@ -105,45 +91,37 @@ mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All 
 
 Appendix A: Data Type Details
 --------------------------------
- No | Code | Description |
-:----|:------|:---- |
-|1. | a | Letters, A-Za-z
-|2. | n | Numbers, 0-9
-|3. | s | Symbols, .:|?*,!&_-
-|4. | {x} | Fixed length x
-|5. | {y..x} | Length range: y – x
-|6. | {y,x} | Number range: 0-9. 0-9
+No | Code | Description
+----|------|----
+1. | a | Letters, A-Za-z
+2. | n | Numbers, 0-9
+3. | s | Symbols, .:|?*,!&_-
+4. | {x} | Fixed length x
+5. | {y..x} | Length range: y – x
+6. | {y,x} | Number range: 0-9. 0-9
 
 Appendix B: M/O Details
 --------------------------------
 No | Code | Description
-:----|:------|:----
-|1. | M | Mandatory field.
-|2. | O | Optional field, value can be empty.
-|3. | C | Conditional
+----|------|----
+1. | M | Mandatory field.
+2. | O | Optional field, value can be empty.
+3. | C | Conditional
 
 Appendix C: Channel details (mpschannel)
 --------------------------------
 No | Code | Description| Type
-:----|:------|:-----|:--------
-|1. | affinonline | Affin Bank(Affin Online) | Online Banking
-|2. | amb  | Am Bank (Am Online) | Online Banking
-|3. | bankislam | Bank Islam | Online Banking
-|4. | cimbclicks | CIMB Bank(CIMB Clicks) | Online Banking
-|5. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
-|6. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
-|7. | maybank2u | Maybank(Maybank2u) | Online Banking
-|8. | pbb  | PublicBank (PBB Online) | Online Banking
-|9. | rhb  | RHB Bank(RHB Now) | Online Banking
-|10. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-|11. | credit | Credit Card/ Debit Card | Credit Card
-|12. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
-|13. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
-|14. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
-|15. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
-|16. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
-|17. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-|18. | paypal| PayPal | Credit Card
+----|------|-----|--------
+1. | affinonline | Affin Bank(Affin Online) | Online Banking
+2. | amb  | Am Bank (Am Online) | Online Banking
+3. | bankislam | Bank Islam | Online Banking
+4. | cimbclicks | CIMB Bank(CIMB Clicks) | Online Banking
+5. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
+6. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
+7. | maybank2u | Maybank(Maybank2u) | Online Banking
+8. | pbb  | PublicBank (PBB Online) | Online Banking
+9. | rhb  | RHB Bank(RHB Now) | Online Banking
+10. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
@@ -157,10 +135,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

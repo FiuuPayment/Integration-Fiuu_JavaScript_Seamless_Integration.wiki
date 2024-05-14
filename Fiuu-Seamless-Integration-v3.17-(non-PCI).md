@@ -1,9 +1,10 @@
 Seamless Integration
 =======================================
 
-Latest update: 2018/07/04
+Latest update: 2018/04/03
+
 - Add new Payment Channel: 
-   - BOOST
+   - Artajasa, credit5, BAY_IB, creditO
 
 Important
 --------------------
@@ -14,14 +15,14 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support: support@fiuu.com**
 
 Include below javascript library in your web.
 
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.18/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.17/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
@@ -35,13 +36,13 @@ Example 2
 ---------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](https://www.molpay.com/seamless-demo/v3.17/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17.zip).
+View our [demo](https://www.molpay.com/seamless-demo/v3.17/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17.zip).
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](https://www.molpay.com/seamless-demo/v3.17/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17.zip).
+View our [demo](https://www.molpay.com/seamless-demo/v3.17/index2.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17.zip).
 
 Usage
 -----
@@ -101,7 +102,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. |
 |mpstcctype | a{4} | *O* | Available value is SALS = Capture Transaction (Default), AUTH = Authorize Transaction |
 |mpsextra |	a{8..65535} |	*O* | Format: <br/>NumOfMer#merA : amtA &#124; merB : amtB &#124; merC : amtC (without space) E.g:3#samsung:30.10&#124;doorstep:120.00&#124;senQ:15.99 |
-|mpssplitinfo |	ans |	*O* | Used for “Alipay Split Payment”. Values with pipe ( **&#124;** ) as data  delimiter and comma ( **&#44;** ) as recipient separator as the format shown below without ‘**&#60;**’ and ‘**&#62;**’ &#58;&#45; <br/> &#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62;&#44;<br/>&#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62; |
+
 
 Appendix A: Data Type Details
 --------------------------------
@@ -261,9 +262,7 @@ Appendix C: Channel details (mpschannel)
 | 133. |  Artajasa 				|	ATM Transfer via ATM Bersama |	Physical Payment											|	IDR
 | 134. |  credit5 				|	Credit Card/ Debit Card 										|	Credit Card											|	MYR
 | 135. |  BAY_IB 				|	Bank of Ayudhya (Krungsri) 										|	Online Banking												|	THB
-| 136. |  creditO                               |	Credit Card / Debit Card								|	Multi Currency Credit Card              | AUD, CNY, SGD, THB, USD, MYR
-| 137. |  BOOST                                 |	e-Wallet								|	e-Wallet                                | MYR
-| 138.  |  AXS					|	AXS Kiosk 																				|	Physical Payment 										|	SGD
+| 136. |  creditO|	Credit Card / Debit Card								|	Multi Currency Credit Card | AUD, CNY, SGD, THB, USD, MYR
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
@@ -277,10 +276,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

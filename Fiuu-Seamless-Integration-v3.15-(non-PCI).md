@@ -15,7 +15,7 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support: support@fiuu.com**
 
 Include below javascript library in your web.
 
@@ -36,13 +36,13 @@ Example 2
 ---------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.15/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.15/seamless-demo-v3.15.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.15/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/raw/seamless3.15/seamless-demo-v3.15.zip).
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.15/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.15/seamless-demo-v3.15.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.15/index2.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/raw/seamless3.15/seamless-demo-v3.15.zip).
 
 Usage
 -----
@@ -266,10 +266,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

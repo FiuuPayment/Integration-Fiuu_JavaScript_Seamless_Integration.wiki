@@ -1,10 +1,9 @@
 Seamless Integration
 =======================================
 
-Latest update: 2018/04/03
+Latest update: 2020/04/02
 
-- Add new Payment Channel: 
-   - Artajasa, credit5, BAY_IB, creditO
+- Added fingerprint
 
 Important
 --------------------
@@ -15,43 +14,44 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support : support@fiuu.com**
 
 Include below javascript library in your web.
 
 ```html
- <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
+ <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.17/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.23/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
 ---------
 ![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
 ```html
-<!-- Button trigger MOLPay Seamless -->
+<!-- Button trigger Razer Merchant Services Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
 ```
 Example 2
 ---------
-![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
+![image](https://user-images.githubusercontent.com/19460508/77296052-ef0a4f00-6d21-11ea-9af4-6072338bdee6.png)
 
-View our [demo](https://www.molpay.com/seamless-demo/v3.17/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17.zip).
+View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
+
 
 Example 3 (Payment Timer Enable)
 --------------------------------
-![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
+![image](https://user-images.githubusercontent.com/19460508/77296058-f3366c80-6d21-11ea-897c-e52c619d3633.png)
 
-View our [demo](https://www.molpay.com/seamless-demo/v3.17/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17.zip).
+View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
 Usage
 -----
 
-The MOLPay seamless plugin process your button, via data attributes or JavaScript.
+The Razer Merchant Services seamless plugin process your button, via data attributes or JavaScript.
 
 <h3>Via data attributes</h3>
 
-Activate a MOLPay seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="1.01"</code> to set value.
+Activate a Razer Merchant Services seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="1.01"</code> to set value.
 
 ```html
 <button type="button" data-toggle="molpayseamless">Pay by Maybank2u</button> 
@@ -59,7 +59,7 @@ Activate a MOLPay seamless without writing JavaScript. Set <code>data-toggle="mo
 
 <h3>Via JavaScript</h3>
 
-Call a MOLPay seamless with id <code>myPay</code> with a single line of JavaScript:
+Call a Razer Merchant Services seamless with id <code>myPay</code> with a single line of JavaScript:
 
 ```javascript
 $( document ).ready(function() {
@@ -83,7 +83,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 
 | Name | Data Type (size) | M/O | Description |
 | ------------- |:-------------:|:-------------:|-------------| 
-| mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay. |
+| mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by Razer Merchant Services. |
 | mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code. |
 | mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. Integer or up to 2 decimal points numeric value. **Min accepted amount : 1.01** |
 | mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant. |
@@ -95,14 +95,16 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant. |
 | mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc. |
 | mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default | 
-| mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.|
+| mpsreturnurl |	ans{1..200} |	*O* |	Used for multiple return URL. All URLs must be registered beforehand with Razer Merchant Services.|
+| mpsnotifyurl |	ans{1..200} |	*O* |	Used for multiple notification URL. All URLs must be registered beforehand with Razer Merchant Services.|
+| mpscallbackurl |	ans{1..200} |	*O* |	Used for multiple callback URL. All URLs must be registered beforehand with Razer Merchant Services.|
 |mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable this feature, append this to the pre-hashing vcode string if mpstimer is in used |
 |mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory when timer is enable. E.g. #timercounter, .timercounter |
 |mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page. |
 |mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. |
 |mpstcctype | a{4} | *O* | Available value is SALS = Capture Transaction (Default), AUTH = Authorize Transaction |
 |mpsextra |	a{8..65535} |	*O* | Format: <br/>NumOfMer#merA : amtA &#124; merB : amtB &#124; merC : amtC (without space) E.g:3#samsung:30.10&#124;doorstep:120.00&#124;senQ:15.99 |
-
+|mpsplitinfo |	ans |	*O* | Used for “Alipay Split Payment”. Values with pipe ( **&#124;** ) as data  delimiter and comma ( **&#44;** ) as recipient separator as the format shown below without ‘**&#60;**’ and ‘**&#62;**’ &#58;&#45; <br/> &#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62;&#44;<br/>&#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62; |
 
 Appendix A: Data Type Details
 --------------------------------
@@ -171,11 +173,11 @@ Appendix C: Channel details (mpschannel)
 | 42.  |  FPX_B2B_BMMB 				|	FPX B2B Bank Muamalat														|	Online Banking											|	MYR 
 | 43.  |  FPX_M2E					|	FPX Maybank2e 																			|	Online Banking											|	MYR 
 | 44.  |  CIMB-VA 					|	CIMB Bank(Virtual Account) 																|	CIMB Clicks / ATM transfer for CIMB customers only		|	MYR 
-| 45.  |  cash-711 					|	7-Eleven(MOLPay Cash)																	|	Physical Payment										|	MYR 
+| 45.  |  cash-711 					|	7-Eleven(Razer Cash)																	|	Physical Payment										|	MYR 
 | 46.  |  cash-epay 				|	e-pay																					|	Physical Payment										|	MYR 
 | 47.  |  WEBCASH 					|	WEBCASH																					|	WEBCASH													|	MYR 
 | 48.  |  PEXPLUS 					|	PEx+ 																					|	Direct Internet Banking									|	MYR 
-| 49.  |  jompay  					|	MOLPay ATM 																					|	Indirect Internet Banking								|	MYR 
+| 49.  |  jompay  					|	Razer ATM 																					|	Indirect Internet Banking								|	MYR 
 | 50.  |  Cash-Esapay 				|	Cash Esapay 																			|	Physical Payment										|	MYR 
 | 51.  |  credit 					|	Credit Card/ Debit Card 																|	Credit Card												|	MYR 
 | 52.  |  mbbezpay					|	Maybank EZ Pay 																			|	Credit Card												|	MYR 
@@ -261,25 +263,67 @@ Appendix C: Channel details (mpschannel)
 | 132. |  NL_SGB_ATM 				|	Sai Gon Bank for Industry and Trade (Saigon Bank) 										|	ATM Online												|	VND, USD
 | 133. |  Artajasa 				|	ATM Transfer via ATM Bersama |	Physical Payment											|	IDR
 | 134. |  credit5 				|	Credit Card/ Debit Card 										|	Credit Card											|	MYR
-| 135. |  BAY_IB 				|	Bank of Ayudhya (Krungsri) 										|	Online Banking												|	THB
-| 136. |  creditO|	Credit Card / Debit Card								|	Multi Currency Credit Card | AUD, CNY, SGD, THB, USD, MYR
+| 135. |  BAY_IB_U 				|	Bank of Ayudhya (Krungsri) 										|	Online Banking												|	THB
+| 136. |  creditO                               |	Credit Card / Debit Card								|	Multi Currency Credit Card              | AUD, CNY, SGD, THB, USD, MYR
+| 137. |  BOOST                                 |	e-Wallet								|	e-Wallet                                | MYR
+| 138.  |  AXS					|	AXS Kiosk 																				|	Physical Payment 										|	SGD
+| 139.  |  BigC					|	Big Central 																				|	Physical Payment 										|	THB
+| 140. |  KTB_IB  				|	Krung Thai Bank 							|	Online Banking												|	THB
+| 141. |  KTB_IB_U  				|	Krung Thai Bank 							|	Online Banking (Fee on user)											|	THB
+| 142. |  BBL_IB  				|	Bangkok Bank 							|	Online Banking												|	THB
+| 143. |  BBL_IB_U  				|	Bangkok Bank 							|	Online Banking (Fee on user)											|	THB
+| 144. |  KBANK_PayPlus				|	Kasikornbank 							|	Online Banking (Fee on user)											|	THB
+| 145. |  RazerPay				|	Razer Pay 							|		e-Wallet											|	MYR
+| 146. |  MB2U_QRPay-Push		        |	Maybank QRPay 							|		e-Wallet											|	MYR
+| 147. |  Alipay-preAuth				|	Alipay Pre-auth 							|		e-Wallet											|	MYR
+| 148. |  GrabPay				|	GrabPay 							|		e-Wallet											|	MYR
+| 149. |  TNG-EWALLET				|	Touch 'N Go 							|		e-Wallet											|	MYR
+| 150. |  ESUN_Cash711				|	ESUN Cash-711 							|		Physical Payment											|	TWD
+| 151. |  ESUN_CashFamilyMart				|	ESUN Cash FamilyMart 							|		Physical Payment											|	TWD
+| 152. |  ESUN_ATM				|	ESUN ATM 							|		Virtual Account											|	TWD
+| 153. |  ESUN_CashHiLife				|	ESUN Cash Hi-Life 							|		Physical Payment											|	TWD
+| 154.  |  credit7 					|	Credit Card/ Debit Card 																|	Multi Currency Credit Card 								|	Multi Currency   
+| 155.  |  FPX_B2B_ABBM | FPX B2B AffinMax | Online Banking | MYR     
+| 156.  |  FPX_B2B_CITIBANK   | FPX B2B CITIBANK | Online Banking | MYR  
+| 157.  |  FPX_B2B_BKRM   | FPX B2B i-bizRAKYAT | Online Banking | MYR  
+| 158.  |  FPX_B2B_PBBE   | FPX B2B Public Bank Enterprise | Online Banking | MYR  
+| 159.  |  FPX_B2B_UOBR   | FPX B2B UOB Regional | Online Banking | MYR  
 
-Data attributes for individual MOLPay seamless
+
+
+Appendix D: mpsbill_desc for Taiwan Channels   
+--------------------------------   
+
+For ​**one**​ item can use below format:   
+`<Product Category>`**​||**`​<Product Name>​`**||**`​<Total Amount>`   
+
+Example:   
+Clothes||baby's clothes||TWD200  
+  
+For ​**more than one**​ items may use format below:   
+`<Product Category>` **​||** `​<Product Name>`​ **;** `​<Product Name>​` **||** `​<Total Amount>`   
+
+Example:   
+Appliances||HITACHI Refrigerator;SAMSUNG TV||TWD16000   
+Appliances||HITACHI Refrigerator;SAMSUNG TV;Sharp Blender||TWD18000   
+
+
+Data attributes for individual Razer Merchant Services seamless
 ----------------------------------------------
-Options for individual MOLPay seamless can alternatively be specified through the use of data attributes, as explained above.
+Options for individual Razer Merchant Services seamless can alternatively be specified through the use of data attributes, as explained above.
 
 Return Parameters
 -----------------
-- All return parameters are same as described in MOLPay API for merchant. 
+- All return parameters are same as described in Razer Merchant Services API for merchant. 
 - Merchant can use the same return URL script for this seamless integration.
 - Once payment done, existing page will be replaced by the merchant return URL.
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

@@ -1,19 +1,9 @@
 Seamless Integration
 =======================================
 
-Latest update: 2016/04/25
+Latest update: 2016/08/11
 
-- Add new Payment Channel: POLi Payment
-
-Updated: 2016/04/14
-
-- Add new Payment Channel: Alipay
-
-Updated 2016/04/01
-
-- Add new Payment Channel: China Union Pay
-- Add VisaCheckout in Credit Card Payment form
-
+- Add new Payment Channel: JOMPay & Cash-Esapay
 
 Important
 --------------------
@@ -24,14 +14,14 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support: support@fiuu.com**
 
 Include below javascript library in your web.
 
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.6/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.8/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
@@ -91,7 +81,7 @@ $( document ).ready(function() {
 Options can be passed via data attributes or JavaScript. For data attributes, append the option name to <code>data-</code>, as in <code>data-mpsamount=""</code>.
 
 | Nama | Data Type (size) | M/O | Description |
-| ------------- |:-------------:|:-------------|:-------------|
+| ------------- |:-------------|:-------------|-------------|
 mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
 mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
 mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
@@ -108,6 +98,8 @@ mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All 
 mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable this feature
 mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory when timer is enable. E.g. #timercounter, .timercounter
 mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page.
+mpstokenstatus | n[0/1] | *O* | To tokenized the transaction.
+mpstcctype | a{4} | *O* | Available value is SALS = Capture Transaction (Default), AUTH = Authorize Transaction
 
 Appendix A: Data Type Details
 --------------------------------
@@ -164,6 +156,9 @@ No | Code | Description| Type
 |30. | polipayment| POLi Payment | Indirect Internet Banking
 |31. | cash-epay| e-pay| Physical Payment
 |32. | WEBCASH | WEBCASH | WEBCASH
+|33. | PEXPLUS| PEx+| Direct Internet Banking
+|34. | jompay| JOMPay| Indirect Internet Banking
+|35. | Cash-Esapay| Cash Esapay| Physical Payment
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
@@ -177,10 +172,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

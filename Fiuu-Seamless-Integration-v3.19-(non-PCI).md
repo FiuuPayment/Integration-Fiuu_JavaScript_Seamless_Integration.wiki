@@ -42,14 +42,14 @@ Example 2
 ---------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](https://www.molpay.com/seamless-demo/v3.19/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/releases/download/v3.19/seamless-demo-v3.19.zip).
+View our [demo](https://www.molpay.com/seamless-demo/v3.19/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/releases/download/v3.19/seamless-demo-v3.19.zip).
 
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](https://www.molpay.com/seamless-demo/v3.19/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/releases/download/v3.19/seamless-demo-v3.19.zip).
+View our [demo](https://www.molpay.com/seamless-demo/v3.19/index2.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/releases/download/v3.19/seamless-demo-v3.19.zip).
 
 Usage
 -----
@@ -290,10 +290,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

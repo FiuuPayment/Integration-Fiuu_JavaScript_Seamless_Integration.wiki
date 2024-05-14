@@ -1,10 +1,6 @@
 Seamless Integration
 =======================================
-Latest update 2015/11/09
-
-- New supporting channel (``enetsD``).
-
-Update 2015/10/29
+Latest update 2015/10/29
 
 - New supporting channel (``paypal``).
 
@@ -31,7 +27,7 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support: support@fiuu.com**
 
 Include below javascript library in your web.
 
@@ -91,8 +87,8 @@ $( document ).ready(function() {
 
 Options can be passed via data attributes or JavaScript. For data attributes, append the option name to <code>data-</code>, as in <code>data-mpsamount=""</code>.
 
-| Nama | Data Type (size) | M/O | Description |
-| ------------- |:-------------:|:-------------|:-------------|
+ Name   |   Data Type (size)   |   M/O   | Description |
+:------- | :------------------: | :-----: | :----------- |
 mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
 mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
 mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
@@ -109,8 +105,8 @@ mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All 
 
 Appendix A: Data Type Details
 --------------------------------
-No | Code | Description
-----|------|----
+ No | Code | Description |
+:----|:------|:---- |
 |1. | a | Letters, A-Za-z
 |2. | n | Numbers, 0-9
 |3. | s | Symbols, .:|?*,!&_-
@@ -121,7 +117,7 @@ No | Code | Description
 Appendix B: M/O Details
 --------------------------------
 No | Code | Description
-----|------|----
+:----|:------|:----
 |1. | M | Mandatory field.
 |2. | O | Optional field, value can be empty.
 |3. | C | Conditional
@@ -129,7 +125,7 @@ No | Code | Description
 Appendix C: Channel details (mpschannel)
 --------------------------------
 No | Code | Description| Type
-----|------|-----|--------
+:----|:------|:-----|:--------
 |1. | affinonline | Affin Bank(Affin Online) | Online Banking
 |2. | amb  | Am Bank (Am Online) | Online Banking
 |3. | bankislam | Bank Islam | Online Banking
@@ -147,8 +143,7 @@ No | Code | Description| Type
 |15. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
 |16. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
 |17. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-|18. | paypal | PayPal | Credit Card
-|19. | enetsD | eNETS | Online Banking
+|18. | paypal| PayPal | Credit Card
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
@@ -162,10 +157,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

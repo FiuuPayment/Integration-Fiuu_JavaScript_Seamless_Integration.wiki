@@ -1,12 +1,10 @@
 Seamless Integration
 =======================================
 
-Latest update: 2017/05/10 
+Latest update: 2017/05/16 
 
 - Add new Payment Channel: 
-   - Maybank EZ Pay
-   - Nganluong
-
+   - CIMB-VA
 
 Important
 --------------------
@@ -17,14 +15,14 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support: support-sa@razer.com**
+**Register your domain by email to our support: support@fiuu.com**
 
 Include below javascript library in your web.
 
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.13/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.14/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
@@ -38,13 +36,13 @@ Example 2
 ---------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.13/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.13/seamless-demo-v3.13.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.14/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/raw/seamless3.14/seamless-demo-v3.14.zip).
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.13/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.13/seamless-demo-v3.13.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.14/index2.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/raw/seamless3.14/seamless-demo-v3.14.zip).
 
 Usage
 -----
@@ -253,6 +251,7 @@ Appendix C: Channel details (mpschannel)
 |122. | NL_TPB_ATM | Tien Phong Commercial Joint Stock Bank (TienPhongBank) | ATM Online
 |123. | NL_NAB_ATM | Nam A commercial joint stock bank (NamABank) | ATM Online
 |124. | NL_SGB_ATM | Sai Gon Bank for Industry and Trade (Saigon Bank) | ATM Online
+|125. | CIMB-VA | CIMB Bank(Virtual Account) | CIMB Clicks / ATM transfer for CIMB customers only
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
@@ -266,10 +265,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com
