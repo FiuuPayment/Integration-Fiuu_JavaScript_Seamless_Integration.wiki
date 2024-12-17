@@ -68,6 +68,12 @@ Example 2
 <p align="center">
 <img src="https://user-images.githubusercontent.com/19460508/188353558-ce2a52a8-0ccf-43e0-91c5-011ba5c52505.png" width="1000px"/>
 </p>
+<p align="center">
+<img src="https://github.com/user-attachments/assets/9b4af97f-9b9d-4114-a9ad-9d50759b96e0" width="1000px"/>
+</p>
+<p align="center">
+<img src="https://github.com/user-attachments/assets/5beb1ea7-19c6-4aef-b6fd-2afdee1563ba" width="1000px"/>
+</p>
 
 Download our [Demo](https://github.com/user-attachments/files/17537311/seamless-demo-v3.28.zip) version.
 
