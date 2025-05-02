@@ -142,35 +142,61 @@ Appendix B: M/O Details
 
 Appendix C: Channel details (mpschannel)
 --------------------------------
-|No | Code | Description| Type | Currency
-|----|------|-----|--------|-------
-| 1. | e2Pay_DANA	| DANA  |  e-Wallet | IDR
-| 2. | e2Pay_LINKAJA_APPLINK	| LINKAJA_APPLINK  |  e-Wallet | IDR
-| 3. | e2Pay_CIMB_OCTO_MOBILE	| CIMB_OCTO_MOBILE  |  e-Wallet | IDR
-| 4. | e2Pay_SHOPEEPAY_JUMPAPP	| SHOPEEPAY_JUMPAPP  |  e-Wallet | IDR
-| 5. | e2Pay_OVO	| OVO  |  e-Wallet | IDR
-| 6. | e2Pay_PERMATA_VA	| PERMATA_VA  |  OTC | IDR
-| 7. | e2Pay_BNI_VA	| BNI_VA  |  OTC | IDR
-| 8. | e2Pay_CIMB_VA	| CIMB_VA  |  OTC | IDR
-| 9. | e2Pay_BCA_VA	| BCA_VA  |  OTC | IDR
-| 10. | e2Pay_BRI_VA	| BRI_VA  |  OTC | IDR
-| 11. | e2Pay_MANDIRI_VA	| MANDIRI_VA  |  OTC | IDR
-| 12. | e2Pay_CIMBOctoClicks_IB	| CIMBOctoClicks_IB  |  Internet Banking | IDR
-| 13. | e2Pay_Kredivo_FN	| Kredivo_FN  |  BNPL | IDR
-| 14. | CIMB_NIAGA	| credit   |  Credid Card | IDR
-| 15. | e2Pay_NUCash	| NUCash  |  e-Wallet | IDR
-| 16. | e2Pay_CIMB_OctoPay	| CIMB Octo Pay  |  e-Wallet | IDR
-| 17. | e2Pay_LINKAJA_QRIS	| LINKAJA_QRIS  |  e-Wallet | IDR
-| 18. | e2Pay_LINKAJA_WCO	| LINKAJA_WCO  |  e-Wallet | IDR
-| 19. | e2Pay_CIMB_QRIS	| CIMB_QRIS  |  e-Wallet | IDR
-| 20. | e2Pay_SHOPEEPAY_QRIS	| SHOPEEPAY_QRIS  |  e-Wallet | IDR
-| 21. | e2Pay_MBayar_QR	| MBayar_QR  |  e-Wallet | IDR
-| 22. | e2Pay_MBayar_Auth	| MBayar_Auth  |  e-Wallet | IDR
-| 23. | e2Pay_Indomaret	| Indomaret  |  OTC | IDR
-| 24. | e2Pay_Alfamart	| Alfamart  |  e-Wallet | IDR
-| 25. | e2Pay_GOPAY	| GOPAY  |  e-Wallet | IDR
-| 26. | e2Pay_DBankPro_IB	| DBankPro_IB  |  Internet Banking | IDR
-| 27. | e2Pay_Indodana_FN	| Indodana_FN  |  BNPL | IDR
+| No | Code                      | Description        		| Type             | Currency |
+| -- | ------------------------- | ------------------------ | ---------------- | -------- |
+| 1  | credit21                  | CIMB_NIAGA         		| Credit Card      | IDR      |
+| 2  | credit22                  | CIMB_NIAGA_MPGS    		| Credit Card      | IDR      |
+| 3  | credit23                  | BCA                		| Credit Card      | IDR      |
+| 4  | DK_PERMATA_VA             | PERMATA_VA         		| OTC              | IDR      |
+| 5  | DK_ALFA                   | DK_ALFA            		| OTC              | IDR      |
+| 6  | DK_Indomaret              | DK_Indomaret       		| OTC              | IDR      |
+| 7  | DK_Danamon_VA             | DK_Danamon_VA      		| OTC              | IDR      |
+| 8  | DK_Mandiri_VA             | DK_Mandiri_VA      		| OTC              | IDR      |
+| 9  | DK_CIMBNiaga_VA           | DK_CIMBNiaga_VA    		| OTC              | IDR      |
+| 10 | DK_BCA_VA                 | DK_BCA_VA          		| OTC              | IDR      |
+| 11 | DK_BRI_VA                 | DK_BRI_VA          		| OTC              | IDR      |
+| 12 | DK_BNI_VA                 | DK_BNI_VA          		| OTC              | IDR      |
+| 13 | DK_Maybank_VA             | DK_Maybank_VA      		| OTC              | IDR      |
+| 14 | DK_Artajasa_VA            | DK_Artajasa_VA     		| OTC              | IDR      |
+| 15 | DK_BRI_IB                 | DK_BRI_IB          		| Internet Banking | IDR      |
+| 16 | DK_BCA_IB                 | DK_BCA_IB          		| Internet Banking | IDR      |
+| 17 | DK_Danamon_IB             | DK_Danamon_IB      		| Internet Banking | IDR      |
+| 18 | DK_CIMBClicks_IB          | DK_CIMBClicks_IB   		| Internet Banking | IDR      |
+| 19 | DK_PermataNet_IB          | DK_PermataNet_IB   		| Internet Banking | IDR      |
+| 20 | DK_Muamalat_IB            | DK_Muamalat_IB     		| Internet Banking | IDR      |
+| 21 | DK_Kredivo_IB             | DK_Kredivo_IB      		| BNPL             | IDR      |
+| 22 | e2Pay_DANA                | e2Pay_DANA               | e-Wallet         | IDR      |
+| 23 | e2Pay_LINKAJA_APPLINK     | e2Pay_LINKAJA_APPLINK	| e-Wallet         | IDR      |
+| 24 | e2Pay_CIMB_OCTO_MOBILE    | e2Pay_CIMB_OCTO_MOBILE 	| e-Wallet         | IDR      |
+| 25 | e2Pay_SHOPEEPAY_JUMPAPP   | e2Pay_SHOPEEPAY_JUMPAPP 	| e-Wallet         | IDR      |
+| 26 | e2Pay_OVO                 | e2Pay_OVO                | e-Wallet         | IDR      |
+| 27 | e2Pay_NUCash              | e2Pay_NUCash             | e-Wallet         | IDR      |
+| 28 | e2Pay_CIMBOctoClicks_IB   | e2Pay_CIMBOctoClicks_IB 	| Internet Banking | IDR      |
+| 29 | e2Pay_Kredivo_FN          | e2Pay_Kredivo_FN        	| BNPL             | IDR      |
+| 30 | CIMB_NIAGA                | CIMB_NIAGA        		| Credit Card      | IDR      |
+| 31 | CIMB_NIAGA_MPGS           | CIMB_NIAGA_MPGS  		| Credit Card      | IDR      |
+| 32 | BCA                       | BCA                		| Credit Card      | IDR      |
+| 33 | e2Pay_CIMB_OctoPay        | e2Pay_CIMB_OctoPay     	| e-Wallet         | IDR      |
+| 34 | e2Pay_PERMATA_VA          | e2Pay_PERMATA_VA        	| OTC              | IDR      |
+| 35 | e2Pay_BNI_VA              | e2Pay_BNI_VA            	| OTC              | IDR      |
+| 36 | e2Pay_CIMB_VA             | e2Pay_CIMB_VA           	| OTC              | IDR      |
+| 37 | e2Pay_BCA_VA              | e2Pay_BCA_VA            	| OTC              | IDR      |
+| 38 | e2Pay_BRI_VA              | e2Pay_BRI_VA            	| OTC              | IDR      |
+| 39 | e2Pay_BSI_VA              | e2Pay_BSI_VA            	| OTC              | IDR      |
+| 40 | e2Pay_MANDIRI_VA          | e2Pay_MANDIRI_VA        	| OTC              | IDR      |
+| 41 | e2Pay_LINKAJA_QRIS        | e2Pay_LINKAJA_QRIS      	| e-Wallet         | IDR      |
+| 42 | e2Pay_LINKAJA_WCO         | e2Pay_LINKAJA_WCO       	| e-Wallet         | IDR      |
+| 43 | e2Pay_CIMB_QRIS           | e2Pay_CIMB_QRIS         	| e-Wallet         | IDR      |
+| 44 | e2Pay_SHOPEEPAY_QRIS      | e2Pay_SHOPEEPAY_QRIS    	| e-Wallet         | IDR      |
+| 45 | e2Pay_MBayar_Auth         | e2Pay_MBayar_Auth       	| e-Wallet         | IDR      |
+| 46 | e2Pay_MBayar_QR           | e2Pay_MBayar_QR         	| e-Wallet         | IDR      |
+| 47 | e2Pay_Indomaret           | e2Pay_Indomaret          | OTC              | IDR      |
+| 48 | e2Pay_Alfamart            | e2Pay_Alfamart           | e-Wallet         | IDR      |
+| 49 | e2Pay_GOPAY               | e2Pay_GOPAY              | e-Wallet         | IDR      |
+| 50 | e2Pay_DBankPro_IB         | e2Pay_DBankPro_IB       	| Internet Banking | IDR      |
+| 51 | e2Pay_Indodana_FN         | e2Pay_Indodana_FN       	| BNPL             | IDR      |
+| 52 | e2Pay_Jenius              | e2Pay_Jenius             | e-Wallet         | IDR      |
+| 53 | e2Pay_WeChatPay_QR        | e2Pay_e2Pay_WeChatPay_QR | e-Wallet         | IDR      |
 
 Revision History
 ----------------
