@@ -87,7 +87,7 @@ Example 2
 <img src="https://github.com/user-attachments/assets/5beb1ea7-19c6-4aef-b6fd-2afdee1563ba" width="1000px"/>
 </p>
 
-Download our [Demo](https://github.com/user-attachments/files/17537311/seamless-demo-v3.28.zip) version.
+Download our [Demo] (https://github.com/user-attachments/files/20035085/seamless-demo-v3.28.new.zip) version.
 
 
 Example 3 (Payment Timer Enable)
