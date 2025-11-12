@@ -7,7 +7,8 @@ Latest update: 2025/11/12
    - SingPost (	Cash-SAM )
    - AXS
 
-Latest update: 2025/03/12
+
+update: 2025/03/12
 
 - Remove obsoleted Payment Channel:
    - Affin Bank (Affin Online, Direct to bank/non-FPX channel)
