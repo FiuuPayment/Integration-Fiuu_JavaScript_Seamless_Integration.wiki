@@ -355,7 +355,6 @@ Appendix C: Channel details (mpschannel)
 | 152.  |  FPX_B2B_AGROBANK   | FPX B2B AGROBANK | Online Banking | MYR 
 | 153.  |  ShopeePay | ShopeePay | e-Wallet | MYR 
 | 154.  |  Rely-PW   | Rely | Buy Now Pay Later | MYR, SGD 
-
 | 159.  |  PN_BT_BPI | Bank of the Philippine Islands Via Paynamics | Online Banking | PHP
 | 160.  |  PN_BT_UBP | Union Bank of the Philippines Via Paynamics | Online Banking | PHP
 | 161.  |  PN_GCASH | GCash Via Paynamics | e-Wallet | PHP
