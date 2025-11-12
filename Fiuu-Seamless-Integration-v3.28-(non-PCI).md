@@ -1,6 +1,12 @@
 Seamless Integration
 =======================================
 
+Latest update: 2025/11/12
+
+- Remove obsoleted Payment Channel:
+   - SingPost (	Cash-SAM )
+   - AXS
+
 Latest update: 2025/03/12
 
 - Remove obsoleted Payment Channel:
@@ -246,7 +252,6 @@ Appendix C: Channel details (mpschannel)
 | 48.  |  Point-BCard 				|	Bcard points 																			|	Wallet (BCard Loyalty Redemption)						|	-
 | 49.  |  ATMVA 					|	ATM Transfer via Permata Bank 															|	Physical Payment 										| 	IDR
 | 50.  |  enetsD 					|	eNETS 																					|	Online Banking 											|	SGD
-| 51.  |  singpost					|	Cash-SAM 																				|	Physical Payment 										|	SGD
 | 52.  |  paysbuy 					|	PaysBuy 																				|	Indirect Internet Banking and Physical Payment			|	THB
 | 53.  |  TH_PB_SCBPN 				|	Paysbuy SCBPN 																			|	Direct Internet Banking									|	THB
 | 54.  |  TH_PB_KTBPN 				|	Paysbuy KTBPN 																			|	Direct Internet Banking									|	THB
@@ -325,7 +330,6 @@ Appendix C: Channel details (mpschannel)
 | 127. |  BAY_IB_U 				|	Bank of Ayudhya (Krungsri) 										|	Online Banking												|	THB
 | 128. |  creditO                               |	Credit Card / Debit Card								|	Multi Currency Credit Card              | AUD, CNY, SGD, THB, USD, MYR
 | 129. |  BOOST                                 |	e-Wallet								|	e-Wallet                                | MYR
-| 130.  |  AXS					|	AXS Kiosk 																				|	Physical Payment 										|	SGD
 | 131. |  KTB_IB  				|	Krung Thai Bank 							|	Online Banking												|	THB
 | 132. |  KTB_IB_U  				|	Krung Thai Bank 							|	Online Banking (Fee on user)											|	THB
 | 133. |  BBL_IB  				|	Bangkok Bank 							|	Online Banking												|	THB
