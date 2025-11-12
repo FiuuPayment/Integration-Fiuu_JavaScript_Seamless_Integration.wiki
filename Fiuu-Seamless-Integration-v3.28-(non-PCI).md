@@ -6,6 +6,7 @@ Latest update: 2025/11/12
 - Remove obsoleted Payment Channel:
    - SingPost (	Cash-SAM )
    - AXS
+   - eNETS Online Banking
 
 
 update: 2025/03/12
@@ -252,7 +253,6 @@ Appendix C: Channel details (mpschannel)
 | 47.  |  paypal 					|	PayPal 																					|	Credit Card 											|	Multi Currency
 | 48.  |  Point-BCard 				|	Bcard points 																			|	Wallet (BCard Loyalty Redemption)						|	-
 | 49.  |  ATMVA 					|	ATM Transfer via Permata Bank 															|	Physical Payment 										| 	IDR
-| 50.  |  enetsD 					|	eNETS 																					|	Online Banking 											|	SGD
 | 52.  |  paysbuy 					|	PaysBuy 																				|	Indirect Internet Banking and Physical Payment			|	THB
 | 53.  |  TH_PB_SCBPN 				|	Paysbuy SCBPN 																			|	Direct Internet Banking									|	THB
 | 54.  |  TH_PB_KTBPN 				|	Paysbuy KTBPN 																			|	Direct Internet Banking									|	THB
@@ -355,10 +355,7 @@ Appendix C: Channel details (mpschannel)
 | 152.  |  FPX_B2B_AGROBANK   | FPX B2B AGROBANK | Online Banking | MYR 
 | 153.  |  ShopeePay | ShopeePay | e-Wallet | MYR 
 | 154.  |  Rely-PW   | Rely | Buy Now Pay Later | MYR, SGD 
-| 155.  |  enetsD_DBS   | eNETS Debit DBS Bank | Online Banking | SGD
-| 156.  |  enetsD_UOB   | eNETS Debit United Oversea Bank | Online Banking | SGD
-| 157.  |  enetsD_OCBC | eNETS Debit OCBC Bank | Online Banking | SGD
-| 158.  |  enetsD_SCB | eNETS Debit SCB Bank | Online Banking | SGD
+
 | 159.  |  PN_BT_BPI | Bank of the Philippine Islands Via Paynamics | Online Banking | PHP
 | 160.  |  PN_BT_UBP | Union Bank of the Philippines Via Paynamics | Online Banking | PHP
 | 161.  |  PN_GCASH | GCash Via Paynamics | e-Wallet | PHP
