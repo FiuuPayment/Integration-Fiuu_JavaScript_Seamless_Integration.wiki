@@ -19,15 +19,15 @@ Include below javascript library in your web.
 ```html
  <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://pay.merchant.razer.com/RMS/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://pay.fiuu.com/RMS/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
 ```
 
-**Update: 21/01/2018** - Notes for sandbox account: please use sandbox url (https://sandbox.merchant.razer.com)
+**Update: 12/02/2026** - Notes for sandbox account: please use sandbox url (https://sandbox-payment.fiuu.com)
 
 ```html
  <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://sandbox.merchant.razer.com/RMS/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://sandbox-payment.fiuu.com/RMS/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
@@ -96,6 +96,11 @@ See: [Channel List Seamless v3.28](https://github.com/FiuuPayment/Integration-Fi
 
 Revision History
 ----------------
+Update 2026/02/12
+- Seamless Integration v3.28(non-PCI)
+
+	- Update sandbox & payment URL
+
 Update 2022/03/29
 - Seamless Integration v3.28(non-PCI)
 
