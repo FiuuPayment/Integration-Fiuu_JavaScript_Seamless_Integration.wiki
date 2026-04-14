@@ -84,16 +84,16 @@ Example 2
 ---------
 
 <p align="center">
-<img width="1920" height="1539" alt="example 2-1" src="https://github.com/user-attachments/assets/f0893e39-d2f9-40b5-be98-a9aae9ec168c" />
+<img width="896" height="1539" alt="example 2-1" src="https://github.com/user-attachments/assets/e451165a-b5ed-4af1-b030-f3adde6a79bd" />
 </p>
 <p align="center">
-<img width="1920" height="921" alt="example 2-2" src="https://github.com/user-attachments/assets/d83629ca-abd7-4eae-a2e2-0b7283a71d2e" />
+<img width="896" height="791" alt="example 2-2" src="https://github.com/user-attachments/assets/37eb613e-c819-428a-b345-795470546fce" />
 </p>
 <p align="center">
-<img width="1509" height="573" alt="example 2-3" src="https://github.com/user-attachments/assets/53d061fd-749f-49bb-bbef-887685ba653a" />
+<img width="896" height="573" alt="example 2-3" src="https://github.com/user-attachments/assets/8257c598-fb87-4a2a-9449-4200b520b490" />
 </p>
 <p align="center">
-<img width="1509" height="573" alt="example 2-4" src="https://github.com/user-attachments/assets/1a306413-5fac-46e0-8578-3b5f61323892" />
+<img width="896" height="573" alt="example 2-4" src="https://github.com/user-attachments/assets/b0507904-6e0b-4839-a5e9-9aaff4b7ff3b" />
 </p>
 
 Download our [Fiuu-Seamless-3.28-Demo](https://github.com/user-attachments/files/26697327/Fiuu-Seamless-3.28-Demo.zip).
@@ -103,7 +103,7 @@ Download our [Fiuu-Seamless-3.28-Demo](https://github.com/user-attachments/files
 Example 3 (Payment Timer Enable)
 --------------------------------
 <p align="center">
-<img src="https://user-images.githubusercontent.com/19460508/188353993-d5deba08-e3ea-4d15-ad44-b8ea895c9098.png" width="1000px"/>
+<img width="896" height="902" alt="example 3 (payment timer)" src="https://github.com/user-attachments/assets/d3042992-5b17-473e-8338-647f0c30b913" />
 </p>
 
 Download our [Fiuu-Seamless-3.28-Demo](https://github.com/user-attachments/files/26697327/Fiuu-Seamless-3.28-Demo.zip).
