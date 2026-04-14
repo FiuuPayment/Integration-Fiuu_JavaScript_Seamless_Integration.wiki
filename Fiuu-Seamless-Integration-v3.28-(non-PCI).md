@@ -82,20 +82,22 @@ Example 1
 ```
 Example 2
 ---------
+
 <p align="center">
-<img src="https://user-images.githubusercontent.com/19460508/188353526-fa673e0e-6d0b-4fce-9dc5-69191d59b33d.png" width="1000px"/>
+<img width="1920" height="1539" alt="example 2-1" src="https://github.com/user-attachments/assets/f0893e39-d2f9-40b5-be98-a9aae9ec168c" />
 </p>
 <p align="center">
-<img src="https://user-images.githubusercontent.com/19460508/188353558-ce2a52a8-0ccf-43e0-91c5-011ba5c52505.png" width="1000px"/>
+<img width="1920" height="921" alt="example 2-2" src="https://github.com/user-attachments/assets/d83629ca-abd7-4eae-a2e2-0b7283a71d2e" />
 </p>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/9b4af97f-9b9d-4114-a9ad-9d50759b96e0" width="1000px"/>
+<img width="1509" height="573" alt="example 2-3" src="https://github.com/user-attachments/assets/53d061fd-749f-49bb-bbef-887685ba653a" />
 </p>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/5beb1ea7-19c6-4aef-b6fd-2afdee1563ba" width="1000px"/>
+<img width="1509" height="573" alt="example 2-4" src="https://github.com/user-attachments/assets/1a306413-5fac-46e0-8578-3b5f61323892" />
 </p>
 
-Download our [Demo] (https://github.com/user-attachments/files/20035085/seamless-demo-v3.28.new.zip) version.
+Download our [Fiuu-Seamless-3.28-Demo](https://github.com/user-attachments/files/26697327/Fiuu-Seamless-3.28-Demo.zip).
+
 
 
 Example 3 (Payment Timer Enable)
@@ -104,7 +106,7 @@ Example 3 (Payment Timer Enable)
 <img src="https://user-images.githubusercontent.com/19460508/188353993-d5deba08-e3ea-4d15-ad44-b8ea895c9098.png" width="1000px"/>
 </p>
 
-Download our [Demo](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) version.
+Download our [Fiuu-Seamless-3.28-Demo](https://github.com/user-attachments/files/26697327/Fiuu-Seamless-3.28-Demo.zip).
 
 Usage
 -----
