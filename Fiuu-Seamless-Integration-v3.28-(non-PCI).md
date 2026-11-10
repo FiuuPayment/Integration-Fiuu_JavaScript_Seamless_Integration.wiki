@@ -1,7 +1,13 @@
 Seamless Integration
 =======================================
 
-Latest update: 2025/11/12
+Latest update: 2026/11/10
+
+- Add new Payment Channel:
+   - fpx_bocm (FPX Bank of China)
+   - fpx_mbsb (FPX MBSB Bank)
+
+update: 2025/11/12
 
 - Remove obsoleted Payment Channel:
    - SingPost (	Cash-SAM )
@@ -470,6 +476,8 @@ Appendix C: Channel details (mpschannel)
 | 269.  | PNCO_UOB  | PayNet CheckOut - United Overseas Bank | Online Banking | MYR
 | 270.  | PNCO_BOCM  | PayNet CheckOut - Bank Of China | Online Banking | MYR
 | 271.  | PNCO_MBSB  | PayNet CheckOut - MBSB Bank | Online Banking | MYR
+| 272.  | fpx_bocm  | FPX Bank of China | Online Banking | MYR
+| 273.  | fpx_mbsb  | FPX MBSB Bank | Online Banking | MYR
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   

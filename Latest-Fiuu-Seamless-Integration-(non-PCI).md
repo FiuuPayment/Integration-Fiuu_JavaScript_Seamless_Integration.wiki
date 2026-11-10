@@ -88,14 +88,19 @@ $( document ).ready(function() {
 
 <h3>Options</h3>
 
-See: [Options Seamless v3.28](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.28-(non-PCI)#options)
+See: [Options Seamless v3.28](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Fiuu-Seamless-Integration-v3.28-(non-PCI)#options)
 
 <h3>Channel List</h3>
 
-See: [Channel List Seamless v3.28](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.28-(non-PCI)#appendix-c-channel-details-mpschannel)
+See: [Channel List Seamless v3.28](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Fiuu-Seamless-Integration-v3.28-(non-PCI)#appendix-c-channel-details-mpschannel)
 
 Revision History
 ----------------
+Update 2026/11/10
+- Seamless Integration v3.28(non-PCI)
+
+	- Add new Payment Channel: fpx_bocm, fpx_mbsb
+
 Update 2026/02/12
 - Seamless Integration v3.28(non-PCI)
 
@@ -274,10 +279,10 @@ Update 2014/12/02
   - New supporting channel (credit card) without normal tokenization or 1-click but do support MasterPass.
 
 Previous version:
-- [Version 3.26](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.26-(non-PCI))
-- [Version 3.23](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.23-(non-PCI))
-- [Version 3.21](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.21-(non-PCI))
-- [Version 3.20](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.20-(non-PCI))
+- [Version 3.26](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Fiuu-Seamless-Integration-v3.26-(non-PCI))
+- [Version 3.23](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Fiuu-Seamless-Integration-v3.23-(non-PCI))
+- [Version 3.21](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Fiuu-Seamless-Integration-v3.21-(non-PCI))
+- [Version 3.20](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/Fiuu-Seamless-Integration-v3.20-(non-PCI))
 - [Version 3.19](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/RazerMS-Seamless-Integration-v3.19-(non-PCI))
 - [Version 3.18](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/RazerMS-Seamless-Integration-v3.18-(non-PCI))
 - [Version 3.17](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/wiki/RazerMS-Seamless-Integration-v3.17-(non-PCI))
