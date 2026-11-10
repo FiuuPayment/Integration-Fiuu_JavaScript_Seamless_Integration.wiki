@@ -33,7 +33,7 @@ Include below javascript library in your web.
 
 Example 1
 ---------
-![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
+![alt text](https://raw.githubusercontent.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/master/pay_via_m2u.png "Example Button")
 ```html
 <!-- Button trigger MOLPay Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
@@ -42,14 +42,14 @@ Example 2
 ---------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](https://www.molpay.com/seamless-demo/v3.19/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/releases/download/v3.19/seamless-demo-v3.19.zip).
+View our [demo](https://www.molpay.com/seamless-demo/v3.19/index.html) or [download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/releases/download/v3.19/seamless-demo-v3.19.zip).
 
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](https://www.molpay.com/seamless-demo/v3.19/index2.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/releases/download/v3.19/seamless-demo-v3.19.zip).
+View our [demo](https://www.molpay.com/seamless-demo/v3.19/index2.html) or [download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/releases/download/v3.19/seamless-demo-v3.19.zip).
 
 Usage
 -----

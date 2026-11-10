@@ -26,7 +26,7 @@ Include below javascript library in your web.
 
 Example 1
 ---------
-![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
+![alt text](https://raw.githubusercontent.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/master/pay_via_m2u.png "Example Button")
 ```html
 <!-- Button trigger Razer Merchant Services Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
@@ -35,14 +35,14 @@ Example 2
 ---------
 ![image](https://user-images.githubusercontent.com/19460508/77296052-ef0a4f00-6d21-11ea-9af4-6072338bdee6.png)
 
-View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
+View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![image](https://user-images.githubusercontent.com/19460508/77296058-f3366c80-6d21-11ea-897c-e52c619d3633.png)
 
-View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
+View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
 Usage
 -----

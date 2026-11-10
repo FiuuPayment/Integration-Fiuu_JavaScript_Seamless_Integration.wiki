@@ -81,7 +81,7 @@ Include below javascript library in your web.
 
 Example 1
 ---------
-![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
+![alt text](https://raw.githubusercontent.com/FiuuPayment/Integration-Fiuu_JavaScript_Seamless_Integration/master/pay_via_m2u.png "Example Button")
 ```html
 <!-- Button trigger Fiuu Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
